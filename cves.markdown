@@ -10,6 +10,16 @@ All of my CVEs are documented here.
 
 --------------------------------------------------------
 
+## CVE-2026-144635
+
+Improper input validation in Reminder prior to version 12.5.06.1 in Android 14, 12.6.03.1 in Android 15, 12.7.08.1 in Android 16, and 12.8.01.2 in Android 17 allows remote attackers to launch arbitrary activity with Reminder privilege.
+
+### References
+
+* [https://security.samsungmobile.com/serviceWeb.smsb?year=2026&month=12](https://security.samsungmobile.com/serviceWeb.smsb?year=2026&month=12) - December 2026 (SVE-2025-6133)
+
+--------------------------------------------------------
+
 ## CVE-2026-20985
 
 Improper input validation in Samsung Members prior to version 5.6.00.11 allows remote attackers to connect arbitrary URL and launch arbitrary activity with Samsung Members privilege. User interaction is required for triggering this vulnerability.
@@ -17,7 +27,6 @@ Improper input validation in Samsung Members prior to version 5.6.00.11 allows r
 ### References
 
 * [https://security.samsungmobile.com/serviceWeb.smsb?year=2026&month=2](https://security.samsungmobile.com/serviceWeb.smsb?year=2026&month=2) - February 2026 (SVE-2025-2348)
-* Technical details coming soon...
 
 --------------------------------------------------------
 
@@ -28,7 +37,6 @@ Improper input validation in Galaxy Store prior to version 4.6.02 allows local a
 ### References
 
 * [https://security.samsungmobile.com/serviceWeb.smsb?year=2026&month=1](https://security.samsungmobile.com/serviceWeb.smsb?year=2026&month=1) - January 2026 (SVE-2025-2080)
-* Technical details coming soon...
 
 --------------------------------------------------------
 
@@ -39,7 +47,6 @@ Improper authorization in Samsung Account prior to version 15.5.01.1 allows loca
 ### References
 
 * [https://security.samsungmobile.com/serviceWeb.smsb?year=2025&month=12](https://security.samsungmobile.com/serviceWeb.smsb?year=2025&month=12) - December 2025 (SVE-2025-2231)
-* Technical details coming soon...
 
 --------------------------------------------------------
 
@@ -50,7 +57,6 @@ Improper input validation in Samsung Account prior to version 15.5.01.1 allows l
 ### References
 
 * [https://security.samsungmobile.com/serviceWeb.smsb?year=2025&month=12](https://security.samsungmobile.com/serviceWeb.smsb?year=2025&month=12) - December 2025 (SVE-2025-2230)
-* Technical details coming soon...
 
 --------------------------------------------------------
 
@@ -61,7 +67,6 @@ Improper input validation in Samsung Members prior to version 5.5.01.3 allows re
 ### References
 
 * [https://security.samsungmobile.com/serviceWeb.smsb?year=2025&month=11](https://security.samsungmobile.com/serviceWeb.smsb?year=2025&month=11) - November 2025 (SVE-2025-2227)
-* Technical details coming soon...
 
 --------------------------------------------------------
 
@@ -72,7 +77,6 @@ Improper export of Android application components in My Files prior to version 1
 ### References
 
 * [https://security.samsungmobile.com/serviceWeb.smsb?year=2025&month=3](https://security.samsungmobile.com/serviceWeb.smsb?year=2025&month=3) - March 2025 (SVE-2024-2146)
-* Technical details coming soon...
 
 --------------------------------------------------------
 
