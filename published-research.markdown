@@ -10,6 +10,28 @@ All of my research which were published on other sites are documented here.
 
 --------------------------------------------------------
 
+## BlackHat 2026 - One Click To System - Exploiting Bixby's Trust Model for Full Device Compromise
+
+During the 2025 Mobile Pwn2Own competition, we identified a series of vulnerabilities affecting Samsung devices. Chained together, these issues resulted in remote system-level compromise triggered by a single user interaction.
+
+What distinguishes this entry from previous submissions is its focus on design oversights in Samsung's virtual assistant, Bixby, that enabled privilege escalation through a single auto-granted Android permission. Because this permission is implicitly approved in many Samsung applications, exploiting just one of them allowed us to issue unauthorized commands to Bixby.
+
+Further analysis revealed that Bixby maintains interprocess communication channels with a wide range of applications, including system components. We leveraged this architecture to force the agent to relay arbitrary commands to privileged services, effectively turning it into a bridge between unprivileged and system domains.
+
+This Briefing presents an architectural and security analysis of the Bixby voice framework and highlights the systemic weaknesses that enabled end-to-end device compromise. Specifically, we will demonstrate how chaining vulnerabilities in preinstalled applications allowed us to leverage the Bixby agent to exfiltrate sensitive data and silently install applications by abusing its system-level capabilities.
+
+BlackHat 2026 Assets:
+
+* Slide Deck: [BlackHat Website](https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Valsamaras%20and%20Gannon-One%20Click%20to%20Syst.pdf)
+    * Backup Slide Deck: [https://yogehi.github.io/assets/2026-blackhat-2026-one-click-to-system/BHUS26-Valsamaras%20and%20Gannon-One%20Click%20to%20Syst.pdf](/assets/2026-blackhat-2026-one-click-to-system/BHUS26-Valsamaras%20and%20Gannon-One%20Click%20to%20Syst.pdf)
+* Talk YouTube Video coming soon...
+
+Links:
+
+* Pwn2Own Success Tweet - [https://x.com/thezdi/status/1981033789984801167](https://x.com/thezdi/status/1981033789984801167)
+
+--------------------------------------------------------
+
 ## OffensiveCon25 - Chainspotting 2: The Unofficial Sequel to the 2018 Talk “Chainspotting”
 
 At Pwn2Own Ireland 2024 (sometimes referred to as Mobile Pwn2Own 2024), there were 61 entries targeting...IoT devices and printers. No wonder "mobile" is not in the event's title anymore. Thankfully, there was still 1 entry that targeted, and successfully pwned, the Samsung Galaxy S24. And now that the issues are patched, it is time to disclose those technical details!
